@@ -3,3 +3,5 @@ Kratos desata el caos en Grecia, asesina a Ares y eventualmente destruye por com
 
 ### Saga Nórdica
 Kratos y Atreus desatan el Ragnarök para derrocar la tiranía de Odín y liberar a los Nueve Reinos.
+
+Tras la caída de Asgard, Kratos decide quedarse a reconstruir los reinos y sanar el mundo.
