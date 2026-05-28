@@ -1,0 +1,1 @@
+* **Kratos:** El Fantasma de Esparta, un guerrero marcado por la tragedia que busca venganza contra los dioses del Olimpo.
