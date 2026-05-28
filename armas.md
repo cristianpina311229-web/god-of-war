@@ -1,0 +1,1 @@
+* **Espadas del Caos:** Armas forjadas en el Inframundo, unidas a los brazos de Kratos por cadenas incandescentes.
